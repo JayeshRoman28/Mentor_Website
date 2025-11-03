@@ -1,0 +1,68 @@
+/* Fonts */
+:root {
+    --default-font: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --heading-font: "Raleway", sans-serif;
+    --nav-font: "Poppins", sans-serif;
+}
+
+:root {
+    --background-color: #ffffff;
+    --default-color: #444444;
+    --heading-color: #37423b;
+    --accent-color: #5fcf80;
+    --surface-color: #ffffff;
+    --contrast-color: #ffffff;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--heading-color);
+    font-family: var(--heading-font);
+}
+
+
+
+/*blur the image*/
+.carousel-item img {
+    filter: blur(1px) brightness(70%);
+}
+
+#header a.hover-success:hover {
+    color: var(--bs-success) !important;
+}
+
+#footer a.hover-data:hover {
+    color: var(--bs-success) !important;
+}
+
+.btn-data:hover {
+    background-color: var(--bs-success);
+}
+
+.stretched-link:hover {
+    color: var(--bs-success) !important;
+
+}
+
+.hover-data:hover{
+    color: var(--bs-success) !important;
+}
+
+.card-data-1:hover{
+    color: var(--bs-success) !important;
+}

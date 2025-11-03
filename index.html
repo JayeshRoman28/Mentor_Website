@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mentor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!--favicon-->
+    <link rel="icon" href="img/favicon.png">
+
+    <!--css-->
+    <link rel="stylesheet" href="main.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!--icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <section class="container-fluid g-0" id="mainwrapper">
+        <section class="container-fluid fixed-top p-0 bg-white" id="header">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12">
+                        <nav class="navbar navbar-expand-lg bg-white ">
+                            <div class="container-fluid">
+                                <a class="navbar-brand" href="index.html"><img src="img/logo-1.png" class="img-fluid"
+                                        alt=""></a>
+                                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown"
+                                    aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                                    <ul class="navbar-nav ms-auto">
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link active text-success" style="font-size:larger;"
+                                                aria-current="page" href="index.html">Home</a>
+                                        </li>
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link text-dark hover-success" style="font-size:larger;"
+                                                href="about.html">About</a>
+                                        </li>
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link text-dark hover-success" style="font-size:larger;"
+                                                href="courses.html">Courses</a>
+                                        </li>
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link text-dark hover-success" style="font-size:larger;"
+                                                href="trainers.html">Trainers</a>
+                                        </li>
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link text-dark hover-success" style="font-size:larger;"
+                                                href="events.html">Events</a>
+                                        </li>
+                                        <li class="nav-item mx-3">
+                                            <a class="nav-link text-dark hover-success" style="font-size:larger;"
+                                                href="contact.html">Contact</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of header-->
+
+        <section class="container-fluid g-0" id="hero-sec">
+            <div id="carouselExampleCaptions">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/hero-bg.jpg" class="d-block w-100 img-fluid" style="height: 600px" alt="...">
+                        <div class="carousel-caption d-flex flex-column justify-content-center align-items-start text-start"
+                            style="height: 500px;">
+                            <h1 class="text-light"><strong>Learning Today, <br> Leading Tomorrow</strong></h1>
+                            <h4 class="text-light">We are team of talented designers making websites with Bootstrap</h4>
+                            <button class="btn-data btn border border-light text-light rounded-pill p-2 px-4"
+                                type="button">Get Started</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section> <!--end of hero-sec-->
+
+        <section class="container-fluid g-0 mt-5" id="corporis">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-xl-6 order-first order-lg-last">
+                        <img src="img/home-img-1.jpg" class="img-fluid mb-2" alt="">
+                    </div>
+                    <div class="col-12 col-xl-6 d-flex align-items-center">
+                        <div class="row">
+                            <div class="col-12">
+                                <h2 class="mb-4"><strong>Voluptatem dignissimos provident quasi corporis</strong></h2>
+                            </div>
+                            <div class="col-12">
+                                <p class="mb-4"><i>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                                        eiusmod
+                                        tempor incididunt ut labore et dolore magna aliqua.</i></p>
+                            </div>
+                            <div class="col-12">
+                                <ul class="list-unstyled">
+                                    <li><i class="bi bi-check text-success me-2 lh-lg"></i>Ullamco laboris nisi ut
+                                        aliquip ex
+                                        ea commodo consequat.</li>
+                                    <li><i class="bi bi-check text-success me-2 lh-lg"></i>Duis aute irure dolor in
+                                        reprehenderit in voluptate velit.</li>
+                                    <li><i class="bi bi-check text-success me-2 lh-lg"></i> Ullamco laboris nisi ut
+                                        aliquip ex
+                                        ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                        trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                                </ul>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn rounded p-2 px-5 text-white my-3 rounded-pill bg-success">Read More
+                                    <i class="bi bi-arrow-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of corporis-->
+
+        <section class="container-fluid bg-light shadow-lg mt-5 py-5" id="numbers">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-md-6 col-xl-3 ">
+                        <h2 class="text-success text-center" style="font-family: var(--default-font);">
+                            <strong>1232</strong>
+                        </h2>
+                        <p class="text-muted text-center">Students</p>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <h2 class="text-success text-center" style="font-family: var(--default-font);">
+                            <strong>64</strong>
+                        </h2>
+                        <p class="text-muted text-center">Courses</p>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <h2 class="text-success text-center" style="font-family: var(--default-font);">
+                            <strong>42</strong>
+                        </h2>
+                        <p class="text-muted text-center">Events</p>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <h2 class="text-success text-center" style="font-family: var(--default-font);">
+                            <strong>24</strong>
+                        </h2>
+                        <p class="text-muted text-center">Trainers</p>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of numbers-->
+
+        <section class="container-fluid g-0 mt-5" id="products">
+            <section class="container">
+                <section class="row justify-content-evenly">
+                    <div class="col-12 col-xl-4 p-3 d-flex flex-column justify-content-center"
+                        style="background-color: #5FCF80;">
+                        <h2 class="text-light p-3"><strong>Why Choose Our Products?</strong></h2>
+                        <p class="text-light p-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                            eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit
+                            Asperiores dolores sed et. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus
+                            optio ad corporis.</p>
+                        <button class="btn rounded p-2 px-4 border border-light text-white my-3 rounded-pill btn-sm"
+                            style="background-color: #5FCF80;">Learn More
+                            ></button>
+                    </div>
+                    <div class="col-12 col-xl-2 border ">
+                        <div class="text-center mt-5 text-success fs-1">
+                            <i class="bi bi-clipboard-data"></i>
+                        </div>
+                        <h5 class="mt-5 text-center">Corporis voluptates officia eiusmod</h5>
+                        <p class="mt-5 text-center">Consequuntur sunt aut quasi enim aliquam quae harum pariatur laboris
+                            nisi ut aliquip</p>
+                    </div>
+                    <div class="col-12 col-xl-2 border ">
+                        <div class="text-center mt-5 text-success fs-1">
+                            <i class="bi bi-gem"></i>
+                        </div>
+                        <h5 class="mt-5 text-center">Ullamco laboris ladore pan</h5>
+                        <p class="mt-5 text-center">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                            officia deserunt</p>
+                    </div>
+                    <div class="col-12 col-xl-2 border ">
+                        <div class="text-center mt-5 text-success fs-1">
+                            <i class="bi bi-inboxes"></i>
+                        </div>
+                        <h5 class="mt-5 text-center">Labore consequatur incidid dolore</h5>
+                        <p class="mt-5 text-center">Aut suscipit aut cum nemo deleniti aut omnis. Doloribus ut maiores
+                            omnis facere</p>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of products-->
+
+
+        <section class="container-fluid g-0 mt-5" id="company">
+            <section class="container">
+                <section class="row gy-3">
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-eye fs-1" style="color: #ffbb2c;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Lorem Ipsum</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-infinity fs-1" style="color: #5578ff;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Dolor Sitema</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-mortarboard fs-1" style="color: #e80368;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Sed
+                                        perspiciatis</a></h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-nut fs-1" style="color: #e361ff;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Magni Dolores</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-shuffle fs-1" style="color: #47aeff;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Nemo Enim</a></h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-star fs-1" style="color: #ffa76e;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Eiusmod Tempor</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-x-diamond fs-1" style="color: #11dbcf;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Midela Teren</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-camera-video fs-1" style="color: #4233ff;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Pira Neve</a></h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-command fs-1" style="color: #b2904f;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Dirada Pack</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-dribbble fs-1" style="color: #b20969;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Moton Ideal</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-activity fs-1" style="color: #ff5828;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Verdo Park</a>
+                                </h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-3">
+                        <div class="row border border-success align-items-center">
+                            <div class="col-2">
+                                <i class="bi bi-brightness-high fs-1" style="color: #29cc61;"></i>
+                            </div>
+                            <div class="col-10 p-3">
+                                <h5><a href="#" class="stretched-link text-decoration-none text-dark">Flavor
+                                        Nivelanda</a></h5>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+            </section>
+        </section> <!--end of company-->
+
+
+        <!-- <section class="container-fluid g-0 mt-5" id="Courses">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12">
+                        <div class="d-flex align-items-center">
+                            <h5 class="text-secondary fw-semibold me-3">COURSES</h5>
+                            <div class="border-bottom border-3 border-success" style="width: 100px;"></div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <h2><strong>Popular Courses</strong></h2>
+                    </div>
+                </section>
+            </section>
+        </section> end of courses -->
+
+        <!-- Courses Section -->
+        <div class="container-fluid py-5 bg-light">
+            <div class="container">
+                <!-- Section Title -->
+                <div class="d-flex align-items-center mb-4">
+                    <h5 class="text-secondary fw-semibold me-3">COURSES</h5>
+                    <div class="border-bottom border-3 border-success" style="width: 50px;"></div>
+
+                </div>
+                <h2><strong>Popular Courses</strong></h2>
+                <!-- Courses Row -->
+                <div class="row g-4">
+                    <!-- Course Card 1 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card shadow-sm border-0 h-100">
+                            <img src="img/course/course-1.webp" class="card-img-top" alt="Web Design">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-success">Web Development</span>
+                                    <h6 class="mb-0 fw-semibold text-dark">$169</h6>
+                                </div>
+                                <h5 class="card-title fw-bold">Website Design</h5>
+                                <p class="card-text text-secondary mb-4">
+                                    Et architecto provident deleniti facere repellat nobis iste. Id facere quia quae
+                                    dolores dolorem tempore.
+                                </p>
+                                <div class="d-flex align-items-center border-top pt-3">
+                                    <img src="img/person/person-m-7.webp" alt="Antonio" class="rounded-circle me-2"
+                                        width="40" height="40">
+                                    <div class="d-flex justify-content-between flex-grow-1">
+                                        <h6 class="mb-0 fw-semibold">Antonio</h6>
+                                        <div class="text-secondary">
+                                            <i class="bi bi-people me-2"></i>50
+                                            <i class="bi bi-heart ms-3"></i>65
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 2 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card shadow-sm border-0 h-100">
+                            <img src="img/course/course-2.webp" class="card-img-top" alt="App Development">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-success">App Development</span>
+                                    <h6 class="mb-0 fw-semibold text-dark">$199</h6>
+                                </div>
+                                <h5 class="card-title fw-bold">Mobile App Design</h5>
+                                <p class="card-text text-secondary mb-4">
+                                    Aperiam, eius similique nulla repellat quisquam ducimus suscipit eaque, iste
+                                    doloribus inventore harum.
+                                </p>
+                                <div class="d-flex align-items-center border-top pt-3">
+                                    <img src="img/person/person-f-14.webp" alt="Maria" class="rounded-circle me-2"
+                                        width="40" height="40">
+                                    <div class="d-flex justify-content-between flex-grow-1">
+                                        <h6 class="mb-0 fw-semibold">Maria</h6>
+                                        <div class="text-secondary">
+                                            <i class="bi bi-people me-2"></i>80
+                                            <i class="bi bi-heart ms-3"></i>90
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 3 -->
+                    <div class="col-md-6 col-xl-4">
+                        <div class="card shadow-sm border-0 h-100">
+                            <img src="img/course/course-3.webp" class="card-img-top" alt="Graphic Design">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="badge bg-success">Graphic Design</span>
+                                    <h6 class="mb-0 fw-semibold text-dark">$149</h6>
+                                </div>
+                                <h5 class="card-title fw-bold">Creative Graphics</h5>
+                                <p class="card-text text-secondary mb-4">
+                                    Voluptatem nobis accusamus neque nulla vero cumque, quasi voluptatem saepe quo
+                                    recusandae facere.
+                                </p>
+                                <div class="d-flex align-items-center border-top pt-3">
+                                    <img src="img/person/person-m-12.webp" alt="John" class="rounded-circle me-2"
+                                        width="40" height="40">
+                                    <div class="d-flex justify-content-between flex-grow-1">
+                                        <h6 class="mb-0 fw-semibold">John</h6>
+                                        <div class="text-secondary">
+                                            <i class="bi bi-people me-2"></i>70
+                                            <i class="bi bi-heart ms-3"></i>85
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- row -->
+            </div><!-- container -->
+        </div><!-- container-fluid -->
+
+        <section class="container-fluid g-0 mb-5" id="trainer">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card" style="width: 23rem;">
+                            <img src="img/trainers/trainer-1.jpg" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title"><strong>Walter White</strong></h5>
+                                <p class="card-text"><i>Web Development</i></p>
+                                <p class="card-text"><i>Magni qui quod omnis unde et eos fuga et exercitationem. Odio
+                                        veritatis perspiciatis quaerat qui aut aut aut</i></p>
+                                <div class="text-light fs-5 m-0">
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-twitter-x"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-facebook"></i></a>
+                                    <a href="#" class="text-secondary me-3  hover-data"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card" style="width: 23rem;">
+                            <img src="img/trainers/trainer-2.jpg" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title"><strong>Sarah Jhinson</strong></h5>
+                                <p class="card-text"><i>Marketing</i></p>
+                                <p class="card-text"><i>Repellat fugiat adipisci nemo illum nesciunt voluptas
+                                        repellendus. In architecto rerum rerum temporibus</i></p>
+                                <div class="text-light fs-5 m-0">
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-twitter-x"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-facebook"></i></a>
+                                    <a href="#" class="text-secondary me-3  hover-data"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-4">
+                        <div class="card" style="width: 23rem;">
+                            <img src="img/trainers/trainer-3.jpg" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h5 class="card-title"><strong>William Anderson</strong></h5>
+                                <p class="card-text"><i>Content</i></p>
+                                <p class="card-text"><i>Voluptas necessitatibus occaecati quia. Earum totam consequuntur qui porro et laborum toro des clara</i></p>
+                                <div class="text-light fs-5 m-0">
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-twitter-x"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-facebook"></i></a>
+                                    <a href="#" class="text-secondary me-3  hover-data"><i
+                                            class="bi bi-instagram"></i></a>
+                                    <a href="#" class="text-secondary me-3 hover-data"><i
+                                            class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
+        </section> <!--end of trainer-->
+
+        <section class="container-fluid bg-light shadow-sm p-3" id="footer">
+            <section class="container">
+                <section class="row">
+                    <div class="col-12 col-md-4 col-xl-4 text-dark">
+                        <ul type="none">
+                            <h3 class="text-dark pb-3">Mentor</h3>
+                            <address>A108 Adam Street<br>New York, NY 535022</address>
+                            <a href="tel:+155895548855" class="text-dark text-decoration-none"><strong>Phone:</strong>
+                                +1 5589 55488 55</a> <br>
+                            <a href="mailto:info@example.com"
+                                class="text-dark text-decoration-none"><strong>Email:</strong> info@example.com</a>
+
+                            <div class="text-light fs-4 m-0">
+                                <a href="#" class="text-secondary me-3 hover-data"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" class="text-secondary me-3 hover-data"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="text-secondary me-3  hover-data"><i class="bi bi-instagram"></i></a>
+                                <a href="#" class="text-secondary me-3 hover-data"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-md-4 col-xl-2 text-dark">
+
+                        <ul type="none">
+                            <li>
+                                <h6>Useful Links</h6>
+                            </li>
+                            <li>
+                                <div class="border-bottom border-success border-3"
+                                    style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            </li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Home</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">About us</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Services</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Terms of
+                                    service</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Privacy policy</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-md-4 col-xl-2 text-dark">
+                        <ul type="none">
+                            <li>
+                                <h6>Our Services</h6>
+                            </li>
+                            <div class="border-bottom border-success border-3"
+                                style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;"></div>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Web Design</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Web Development</a>
+                            </li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Product
+                                    Management</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Marketing</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none lh-lg hover-data">Graphic Design</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-xl-4 text-dark mt-md-3 mt-xl-0">
+                        <ul type="none">
+                            <li>
+                                <h6>Our Newsletter</h6>
+                            </li>
+                            <div class="border-bottom border-success border-3"
+                                style="width: 30px;  height: 3px; margin-top: -5px; margin-bottom: 10px;">
+                            </div>
+                            <li>
+                                <p class="text-muted">Subscribe to our newsletter and receive the latest news about our
+                                    products and services!
+                                </p>
+                            </li>
+
+                            <li>
+                                <div class="input-group mb-3">
+                                    <input type="text" class="form-control border-success rounded-pill rounded-end-0"
+                                        placeholder="">
+                                    <button class="btn btn-success text-white rounded-pill rounded-start-0 px-4"
+                                        type="button">
+                                        Subscribe
+                                    </button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="container bg-light bg-gradient shadow-lg">
+                        <div class="col-12 text-dark text-center p-2">
+                            <p>&copy; Copyright <strong>MyWebsite</strong>. All Rights Reserved</p>
+                            <p>Designed by <span class="text-success">Jayesh Roman</span></p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </section> <!--end of footer-->
+
+    </section> <!--end of mainwrapper-->
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
